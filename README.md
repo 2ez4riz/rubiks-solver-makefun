@@ -1,5 +1,9 @@
 # Rubik's Cube Solver — make.fun bounty
 
+[![make.fun bounty](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/2ez4riz/rubiks-solver-makefun/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/2ez4riz/rubiks-solver-makefun/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 A zero-dependency two-phase (Kociemba) Rubik's Cube solver in TypeScript,
 written from scratch for the make.fun bounty
 "Build the best Rubik's Cube solver, 6 December 2026" ($150).
@@ -56,4 +60,3 @@ grading limit.
 
 `test/` holds the verification harness (practice set, determinism, random
 scrambles, edge cases) and is not part of the submitted repo.
-See `verify-log.md` for measured results.
